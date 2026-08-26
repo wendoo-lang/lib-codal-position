@@ -1,18 +1,18 @@
 {
   "name": "Position",
   "version": "0.1.4",
-  "identity": "mindcraft-lang/lib-codal-position",
+  "identity": "wendoo-lang/lib-codal-position",
   "description": "A two-axis position value type for CODAL-based targets.",
   "files": [
     "index.ts"
   ],
   "targets": {
-    "mindcraft-lang/lib-codal": {
+    "wendoo-lang/lib-codal": {
       "packageVersion": "^0.2.0"
     }
   },
   "app": {
-    "@mindcraft-lang/microbit-sim": {
+    "@wendoo/microbit-sim": {
       "brainOrder": [],
       "simulator": {
         "order": [
