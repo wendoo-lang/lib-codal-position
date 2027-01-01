@@ -1,6 +1,6 @@
 {
   "name": "Position",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "identity": "wendoo-lang/lib-codal-position",
   "description": "A two-axis position value type for CODAL-based targets.",
   "files": [
